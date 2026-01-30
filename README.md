@@ -1,4 +1,5 @@
 
+
 # Enrique | AI Automation & Conversational Systems Portfolio
 Sorry if it's too simple, I've never made my profile like this before!
 I learned everything on my own; school doesn't teach you anything about real life!
@@ -7,6 +8,51 @@ Welcome.
 This repository presents my practical experience designing, implementing and operating conversational AI flows and automated workflows used in real business environments.
 
 I focus on building systems that actually work in production: customer support flows, telecom operations, ticketing, data validation and process automation.
+
+# Conversational AI – Customer Support Flow
+
+This project shows how I design deterministic conversational flows for AI voice and chat agents used in real customer support environments.
+
+## What it does
+This flow guides a customer through:
+- Identifying the issue
+- Validating service data
+- Diagnosing the problem
+- Creating a ticket or escalating to a human agent
+
+## Flow logic
+1. Greet the user  
+2. Ask for service ID  
+3. Validate customer  
+4. Ask for problem type  
+5. Run decision tree  
+6. Provide solution or create ticket  
+
+This logic is used in AI voice agents and IVR automation systems.
+
+## Why this matters
+It reduces human workload and gives customers faster, more accurate answers.
+/projects/n8n-automation/README.md
+# Automation Workflow – Ticket & Customer Sync
+
+This project represents how I build automated workflows similar to n8n.
+
+## What it does
+This workflow:
+- Receives customer input
+- Validates data
+- Checks service status
+- Creates or updates tickets
+- Sends notifications
+
+## System logic
+1. User submits request  
+2. Data is validated  
+3. System checks status  
+4. Ticket is created or updated  
+5. Notification is sent  
+
+This replaces manual back-office work.
 
 ---
 
